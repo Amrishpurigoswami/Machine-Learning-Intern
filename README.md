@@ -1,4 +1,4 @@
-# AutoStream AI Agent 🚀
+# SaaS-AutoStream-Sales AI Agent 🚀
 
 This project is a simple conversational AI agent built for a SaaS product called **AutoStream**.
 
